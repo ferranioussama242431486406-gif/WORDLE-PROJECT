@@ -1,7 +1,7 @@
 #include"solver.h"
 #include<stdio.h>
 #include<string.h>
-#include<ctype.h>
+#include<stdbool.h>
 
 void compute_feedback(const char *guess, const char *target, char feedback[6]){
     bool used[5]={0}; //prépare un tableau
@@ -17,7 +17,7 @@ void compute_feedback(const char *guess, const char *target, char feedback[6]){
     }
     //yellow letters
     for (int i=0;i<5;i++){
-        if (feedback[i]='G') {continue;}
+        if (feedback[i]=='G') {continue;}
         for(int j=0;j<5;j++){
             if (!used[j] && guess[i]==target[j]){
                 feedback[i]='Y';
