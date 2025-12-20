@@ -29,15 +29,6 @@ int load_dictionnnary(const char *filename, char ***words){
     return count;
 }
 
-int is_valid_word(const char *word, char **dictionnary ,int number_words){
-    for (int i=0;i<number_words;i++){
-        if(strcmp(word,dictionnary[i])==0){
-            return 1;//mot existe dans le dictionnaire
-        }
-    }
-    return 0;
-}
-
 void read_users_word(char word[6]){
   char buffer[100];
   while(1){//boucle infinie
@@ -64,4 +55,5 @@ void read_users_word(char word[6]){
   word[5]='\0';
   break;
 }
+
 }
